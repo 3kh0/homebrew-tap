@@ -5,7 +5,7 @@ cask "slick" do
   sha256 arm:   "fc8a8942a48d1c6c858c7bd3893c80c66a9787bb0e2083829f291faae2360cda",
          intel: "cb3d1c0070f47278d2ff9ab35753b57886f4b0e547365fd8a24a149fac15c23f"
 
-  url "https://github.com/3kh0/slick/releases/download/v#{version.split(".").last}/Slick-#{version}-mac-#{arch}.zip"
+  url "https://github.com/3kh0/slick/releases/download/v#{version.patch}/Slick-#{version}-mac-#{arch}.zip"
   name "Slick"
   desc "Slack client with custom themes and plugins"
   homepage "https://github.com/3kh0/slick"

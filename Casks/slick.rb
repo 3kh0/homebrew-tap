@@ -1,9 +1,9 @@
 cask "slick" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.176"
-  sha256 arm:   "201106f6ffeab566d16d8f68bbec2b18536100609d6f618188508b622525cae4",
-         intel: "cb00d5737595a6672a8652d3377f301ec7eda99122823aae9d946b4f21f65457"
+  version "2.0.177"
+  sha256 arm:   "af116a1e858e6a04fff1a6fbd25fd102ea4bac3bd53223b75281f060b98a8728",
+         intel: "ad4c8dc8c0764198ce344332dadebf9e1780a72d3be8762afd70a4e0e93ae2c6"
 
   url "https://github.com/3kh0/slick/releases/download/v#{version.patch}/Slick-#{version}-mac-#{arch}.zip"
   name "Slick"
